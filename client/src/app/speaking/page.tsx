@@ -1,5 +1,11 @@
-import Controller from '@/components/speaking/Controller';
+'use client';
+
 import React from 'react';
+import dynamic from 'next/dynamic';
+
+const Controller = dynamic(() => import('@/components/speaking/Controller'), {
+    ssr: false,
+});
 import { FaUserCircle } from 'react-icons/fa';
 import { FiHeadphones } from 'react-icons/fi';
 
